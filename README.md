@@ -1,2 +1,0 @@
-# manthanseo.github.io
-portfolio
